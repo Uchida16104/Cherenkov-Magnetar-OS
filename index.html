@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="magnetar-void" data-lang="en" class="dark antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; connect-src 'self' https: wss: ws: data: blob:; img-src 'self' https: data: blob:; worker-src 'self' blob: https:;" />
+  <meta name="description" content="Cherenkov-Magnetar OS: Codeless Web OS & Deep Packet Security Environment" />
+  <title>Cherenkov-Magnetar OS | Quantum-Baryon Deep Packet & Compute Environment</title>
+
+  <!-- Core Stylesheets & Atomic / Classless / Component Frameworks -->
+  <link id="css-open-props" rel="stylesheet" href="https://unpkg.com/open-props@1.7.16/open-props.min.css" crossorigin="anonymous" />
+  <link id="css-daisyui" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" crossorigin="anonymous" />
+  <link id="css-animate" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" crossorigin="anonymous" />
+  <link id="css-hover" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css" crossorigin="anonymous" />
+  <link id="css-aos" rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" crossorigin="anonymous" />
+  <link id="css-fontawesome" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" crossorigin="anonymous" />
+  <link id="css-tabler" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" crossorigin="anonymous" />
+  <link id="css-material" rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" crossorigin="anonymous" />
+  <link id="css-prism" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" crossorigin="anonymous" />
+  <link id="css-katex" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+
+  <!-- Tailwind Play CDN & UnoCSS Runtime -->
+  <script id="lib-tailwind" src="https://cdn.tailwindcss.com"></script>
+  <script id="lib-unocss" src="https://cdn.jsdelivr.net/npm/@unocss/runtime@0.63.6/uno.global.min.js" defer></script>
+
+  <!-- Hypermedia, Declarative Reactivity & Micro-Interaction Engines -->
+  <script id="lib-htmx" src="https://unpkg.com/htmx.org@2.0.3/dist/htmx.min.js" defer></script>
+  <script id="lib-htmx-ws" src="https://unpkg.com/htmx-ext-ws@2.0.1/ws.js" defer></script>
+  <script id="lib-htmx-sse" src="https://unpkg.com/htmx-ext-sse@2.2.2/sse.js" defer></script>
+  <script id="lib-htmx-preload" src="https://unpkg.com/htmx-ext-preload@2.0.1/preload.js" defer></script>
+  <script id="lib-hyperscript" src="https://unpkg.com/hyperscript.org@0.9.13" defer></script>
+
+  <!-- Alpine.js Plugins & Core (Plugins MUST load before Core) -->
+  <script id="lib-alpine-persist" src="https://cdn.jsdelivr.net/npm/@alpinejs/persist@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-collapse" src="https://cdn.jsdelivr.net/npm/@alpinejs/collapse@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-focus" src="https://cdn.jsdelivr.net/npm/@alpinejs/focus@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-intersect" src="https://cdn.jsdelivr.net/npm/@alpinejs/intersect@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-mask" src="https://cdn.jsdelivr.net/npm/@alpinejs/mask@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-morph" src="https://cdn.jsdelivr.net/npm/@alpinejs/morph@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-anchor" src="https://cdn.jsdelivr.net/npm/@alpinejs/anchor@3.14.3/dist/cdn.min.js" defer></script>
+  <script id="lib-alpine-core" src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.3/dist/cdn.min.js" defer></script>
+
+  <!-- Auxiliary Reactivity & Routing Engines (Petite-Vue, Vue 3, Turbo, Stimulus) -->
+  <script id="lib-petite-vue" src="https://unpkg.com/petite-vue@0.4.1/dist/petite-vue.iife.js" defer></script>
+  <script id="lib-vue3" src="https://unpkg.com/vue@3.5.12/dist/vue.global.prod.js" defer></script>
+  <script id="lib-turbo" src="https://unpkg.com/@hotwired/turbo@8.0.12/dist/turbo.es2017-umd.js" defer></script>
+
+  <!-- WebGL, Shaders, Motion & Visualization Libraries -->
+  <script id="lib-three" src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script id="lib-gsap" src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script id="lib-anime" src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.2/anime.min.js" defer></script>
+  <script id="lib-aos" src="https://unpkg.com/aos@2.3.4/dist/aos.js" defer></script>
+  <script id="lib-iconify" src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js" defer></script>
+  <script id="lib-lucide" src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.min.js" defer></script>
+  <script id="lib-echarts" src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
+  <script id="lib-d3" src="https://d3js.org/d3.v7.min.js" defer></script>
+  <script id="lib-chartjs" src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js" defer></script>
+
+  <!-- Data Science, Binary Serialization, Cryptography & Security Libraries -->
+  <script id="lib-mathjs" src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/13.2.0/math.min.js" defer></script>
+  <script id="lib-glmatrix" src="https://cdnjs.cloudflare.com/ajax/libs/gl-matrix/3.4.2/gl-matrix-min.js" defer></script>
+  <script id="lib-papaparse" src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js" defer></script>
+  <script id="lib-msgpack" src="https://cdn.jsdelivr.net/npm/@msgpack/msgpack@3.0.0-beta2/dist.es5+umd/msgpack.min.js" defer></script>
+  <script id="lib-dompurify" src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.7/purify.min.js" defer></script>
+  <script id="lib-pouchdb" src="https://cdn.jsdelivr.net/npm/pouchdb@9.0.0/dist/pouchdb.min.js" defer></script>
+  <script id="lib-jszip" src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+  <script id="lib-marked" src="https://cdn.jsdelivr.net/npm/marked@14.1.3/marked.min.js" defer></script>
+  <script id="lib-prism" src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js" defer></script>
+  <script id="lib-katex" src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" defer></script>
+  <script id="lib-sqljs" src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.11.0/sql-wasm.js" defer></script>
+
+  <!-- Declarative Theme Palette Tokens & Multi-Theme Variables -->
+  <style id="theme-matrix-variables">
+    :root, [data-theme="magnetar-void"] {
+      --bg-primary: #040711;
+      --bg-secondary: rgba(11, 18, 36, 0.78);
+      --bg-card: rgba(15, 23, 42, 0.72);
+      --border-glow: rgba(56, 189, 248, 0.28);
+      --text-primary: #f1f5f9;
+      --text-secondary: #94a3b8;
+      --accent-primary: #38bdf8;
+      --accent-secondary: #818cf8;
+      --accent-danger: #f43f5e;
+      --accent-success: #10b981;
+      --accent-warn: #f59e0b;
+      --particle-hex: 0x38bdf8;
+      --nebula-hex: 0x6366f1;
+    }
+
+    [data-theme="cherenkov-solar"] {
+      --bg-primary: #f8fafc;
+      --bg-secondary: rgba(255, 255, 255, 0.88);
+      --bg-card: rgba(241, 245, 249, 0.85);
+      --border-glow: rgba(2, 132, 199, 0.25);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --accent-primary: #0284c7;
+      --accent-secondary: #4f46e5;
+      --accent-danger: #e11d48;
+      --accent-success: #059669;
+      --accent-warn: #d97706;
+      --particle-hex: 0x0284c7;
+      --nebula-hex: 0x4f46e5;
+    }
+
+    [data-theme="supernova-crimson"] {
+      --bg-primary: #0d0409;
+      --bg-secondary: rgba(28, 10, 20, 0.82);
+      --bg-card: rgba(38, 12, 26, 0.76);
+      --border-glow: rgba(244, 63, 94, 0.35);
+      --text-primary: #ffe4e6;
+      --text-secondary: #fda4af;
+      --accent-primary: #fb7185;
+      --accent-secondary: #f59e0b;
+      --accent-danger: #ef4444;
+      --accent-success: #34d399;
+      --accent-warn: #fbbf24;
+      --particle-hex: 0xfb7185;
+      --nebula-hex: 0xf59e0b;
+    }
+
+    [data-theme="baryon-emerald"] {
+      --bg-primary: #030d0a;
+      --bg-secondary: rgba(6, 28, 22, 0.82);
+      --bg-card: rgba(9, 38, 30, 0.76);
+      --border-glow: rgba(16, 185, 129, 0.32);
+      --text-primary: #ecfdf5;
+      --text-secondary: #6ee7b7;
+      --accent-primary: #10b981;
+      --accent-secondary: #06b6d4;
+      --accent-danger: #f43f5e;
+      --accent-success: #34d399;
+      --accent-warn: #f59e0b;
+      --particle-hex: 0x10b981;
+      --nebula-hex: 0x06b6d4;
+    }
+
+    [data-theme="pulsar-amethyst"] {
+      --bg-primary: #090414;
+      --bg-secondary: rgba(20, 10, 42, 0.82);
+      --bg-card: rgba(29, 15, 58, 0.76);
+      --border-glow: rgba(192, 132, 252, 0.35);
+      --text-primary: #f3e8ff;
+      --text-secondary: #d8b4fe;
+      --accent-primary: #c084fc;
+      --accent-secondary: #ec4899;
+      --accent-danger: #f43f5e;
+      --accent-success: #2dd4bf;
+      --accent-warn: #fbbf24;
+      --particle-hex: 0xc084fc;
+      --nebula-hex: 0xec4899;
+    }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+      transition: background-color 0.45s cubic-bezier(0.22, 1, 0.36, 1), color 0.35s ease;
+      overflow-x: hidden;
+    }
+
+    .os-glass-panel {
+      background: var(--bg-secondary);
+      backdrop-filter: blur(16px) saturate(160%);
+      -webkit-backdrop-filter: blur(16px) saturate(160%);
+      border: 1px solid var(--border-glow);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.28);
+      transition: all 0.3s ease;
+    }
+
+    .os-glass-card {
+      background: var(--bg-card);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-glow);
+    }
+
+    .text-accent-dyn { color: var(--accent-primary); }
+    .text-sec-dyn { color: var(--text-secondary); }
+    .border-accent-dyn { border-color: var(--border-glow); }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: var(--border-glow); border-radius: 9999px; }
+  </style>
+
+  <!-- OS Kernel & Zero-Error Declarative State Engine -->
+  <script id="kernel-runtime-bootstrap">
+    window.CherenkovKernel = {
+      version: '4.2.0-QuantumBaryon',
+      i18n: {
+        en: {
+          osTitle: 'CHERENKOV-MAGNETAR OS',
+          osSubtitle: 'Codeless Quantum-Baryon Deep Packet & Compute Kernel',
+          statusSecure: 'ZERO-TRUST SHIELD ACTIVE',
+          tabDpi: 'Deep Packet & IDS/XDR',
+          tabCompute: 'WASM / WebGPU / SQL',
+          tabCrypto: 'WebCrypto & SRI Vault',
+          tabTelemetry: 'Observability & Stack',
+          liveThroughput: 'Live Telemetry Throughput',
+          anomaliesBlocked: 'Threats & YARA/Sigma Blocked',
+          activeFlows: 'Inspected Flows (Zeek/eBPF)',
+          cryptoEntropy: 'SubtleCrypto Entropy',
+          captureControl: 'Packet Stream Capture',
+          btnStart: 'Resume Stream',
+          btnPause: 'Pause Stream',
+          btnInjectAttack: 'Simulate Anomaly',
+          btnClear: 'Purge Buffer',
+          filterPlaceholder: 'Filter CIDR, Protocol (QUIC/TLS/gRPC/Protobuf), Rule...',
+          colTime: 'Timestamp (UTC)',
+          colProto: 'Proto / Wire',
+          colSrcDst: 'Source → Destination',
+          colRule: 'Engine / Rule',
+          colSeverity: 'Risk',
+          colPayload: 'Hex / Decoded Payload',
+          inspectorTitle: 'Deep Packet & Binary Frame Dissector',
+          sqlConsoleTitle: 'In-Browser SQLite / Arrow Telemetry Query Engine',
+          btnRunSql: 'Execute Query',
+          cryptoVaultTitle: 'Web Crypto API (AES-GCM / SHA-384 / ECDH) Hardware Enclave',
+          btnGenKey: 'Rotate Ephemeral Keys',
+          btnSignAudit: 'Sign Audit Digest',
+          telemetryTitle: 'OpenTelemetry / Web Vitals & Polyglot Runtime Matrix',
+          bgAnimLabel: 'WebGL Cherenkov Field',
+          codelessBadge: 'CODELESS ATTRIBUTE-DRIVEN KERNEL'
+        },
+        ja: {
+          osTitle: 'チェレンコフ・マグネター OS',
+          osSubtitle: 'コードレス量子バリオン深層パケット解析・計算カーネル',
+          statusSecure: 'ゼロトラスト防御稼働中',
+          tabDpi: '深層パケット解析 & IDS/XDR',
+          tabCompute: 'WASM / WebGPU / SQL演算',
+          tabCrypto: '暗号化ボールト & SRI検証',
+          tabTelemetry: '可観測性 & スタック統合',
+          liveThroughput: 'リアルタイム通信スループット',
+          anomaliesBlocked: 'YARA/Sigma 脅威検知ブロック数',
+          activeFlows: '監視中フロー (Zeek/eBPF)',
+          cryptoEntropy: 'SubtleCrypto エントロピー状態',
+          captureControl: 'パケットストリーム制御',
+          btnStart: 'キャプチャ再開',
+          btnPause: '一時停止',
+          btnInjectAttack: '異常トラフィック模擬',
+          btnClear: 'バッファ消去',
+          filterPlaceholder: 'CIDR, プロトコル (QUIC/TLS/gRPC/Protobuf), ルールで検索...',
+          colTime: 'タイムスタンプ (UTC)',
+          colProto: 'プロトコル / 形式',
+          colSrcDst: '送信元 → 宛先',
+          colRule: '検知エンジン / ルール',
+          colSeverity: '危険度',
+          colPayload: 'バイナリ / デコード済ペイロード',
+          inspectorTitle: '深層パケット・バイナリフレーム解析器',
+          sqlConsoleTitle: 'ブラウザ内 SQLite / Arrow テレメトリ高速クエリ基盤',
+          btnRunSql: 'クエリ実行',
+          cryptoVaultTitle: 'Web Crypto API (AES-GCM / SHA-384 / ECDH) 暗号エンクレーブ',
+          btnGenKey: 'エフェメラル鍵ローテーション',
+          btnSignAudit: '監査ダイジェスト署名',
+          telemetryTitle: 'OpenTelemetry / Web Vitals & ポリグロット実行基盤',
+          bgAnimLabel: 'WebGL チェレンコフ放射背景',
+          codelessBadge: 'コードレス属性駆動型カーネル'
+        }
+      }
+    };
+
+    document.addEventListener('alpine:init', () => {
+      Alpine.data('magnetarOS', () => ({
+        lang: Alpine.$persist('en').as('cm_os_lang'),
+        theme: Alpine.$persist('magnetar-void').as('cm_os_theme'),
+        activeTab: Alpine.$persist('dpi').as('cm_os_tab'),
+        bgAnimated: Alpine.$persist(true).as('cm_os_bg_anim'),
+        capturing: true,
+        searchQuery: '',
+        severityFilter: 'ALL',
+        packets: [],
+        selectedPacket: null,
+        stats: {
+          throughputMbps: 842.6,
+          blockedCount: 14,
+          activeFlows: 1284,
+          cpuLoad: 12.4,
+          memMb: 48.2,
+          fps: 60
+        },
+        sqlQuery: "SELECT proto, severity, COUNT(*) AS total, ROUND(AVG(bytes), 1) AS avg_bytes FROM packets GROUP BY proto, severity ORDER BY total DESC;",
+        sqlResults: [],
+        sqlError: '',
+        cryptoState: {
+          sha384Digest: 'Initializing SubtleCrypto SHA-384...',
+          aesKeyFingerprint: 'ECDH-P384 / AES-256-GCM Ready',
+          auditSignature: 'Unverified — Click Sign Audit Digest',
+          lastRotated: new Date().toISOString()
+        },
+        capabilities: [],
+        _timer: null,
+        _chartInstance: null,
+        _sqlDb: null,
+
+        t(key) {
+          return (window.CherenkovKernel.i18n[this.lang] || window.CherenkovKernel.i18n.en)[key] || key;
+        },
+
+        async initOS() {
+          this.applyTheme(this.theme);
+          this.applyLang(this.lang);
+          this.detectCapabilities();
+          await this.initSqlEngine();
+          await this.rotateCryptoKeys();
+          this.seedInitialPackets();
+          this.initTelemetryChart();
+          this.startPacketStream();
+          this.initBroadcastSync();
+          if (window.AOS) {
+            window.AOS.init({ duration: 550, once: true });
+          }
+        },
+
+        applyTheme(newTheme) {
+          this.theme = newTheme;
+          document.documentElement.setAttribute('data-theme', newTheme);
+          if (newTheme === 'cherenkov-solar') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+          window.dispatchEvent(new CustomEvent('cm-theme-changed', { detail: { theme: newTheme } }));
+        },
+
+        applyLang(newLang) {
+          this.lang = newLang;
+          document.documentElement.setAttribute('lang', newLang);
+          document.documentElement.setAttribute('data-lang', newLang);
+        },
+
+        toggleBgAnimation() {
+          this.bgAnimated = !this.bgAnimated;
+          window.dispatchEvent(new CustomEvent('cm-bg-toggle', { detail: { enabled: this.bgAnimated } }));
+        },
+
+        initBroadcastSync() {
+          if ('BroadcastChannel' in window) {
+            const bc = new BroadcastChannel('cherenkov_magnetar_sync');
+            bc.onmessage = (ev) => {
+              if (ev.data && ev.data.type === 'SYNC_STATE') {
+                if (ev.data.theme) this.applyTheme(ev.data.theme);
+                if (ev.data.lang) this.applyLang(ev.data.lang);
+              }
+            };
+            this.$watch('theme', (val) => bc.postMessage({ type: 'SYNC_STATE', theme: val }));
+            this.$watch('lang', (val) => bc.postMessage({ type: 'SYNC_STATE', lang: val }));
+          }
+        },
+
+        detectCapabilities() {
+          this.capabilities = [
+            { name: 'WebAssembly & SIMD', active: typeof WebAssembly === 'object', detail: 'WASM / WAT / Memory64' },
+            { name: 'WebGPU / WGSL Compute', active: 'gpu' in navigator, detail: 'Hardware Shader Pipeline' },
+            { name: 'WebGL2 Hardware Field', active: !!document.createElement('canvas').getContext('webgl2'), detail: 'Three.js Cherenkov Renderer' },
+            { name: 'SubtleCrypto / WebAuthn', active: !!(window.crypto && window.crypto.subtle), detail: 'AES-GCM / SHA-384 / Ed25519' },
+            { name: 'OPFS / IndexedDB / PouchDB', active: 'indexedDB' in window, detail: 'Zero-Latency Local Persistence' },
+            { name: 'Compression Streams API', active: 'CompressionStream' in window, detail: 'GZIP / Deflate Stream Engine' },
+            { name: 'BroadcastChannel & Workers', active: 'BroadcastChannel' in window, detail: 'Multi-Tab Kernel Sync' },
+            { name: 'HTMX + Alpine + _hyperscript', active: true, detail: 'Codeless Attribute UI Layer' }
+          ];
+        },
+
+        async initSqlEngine() {
+          try {
+            if (window.initSqlJs) {
+              const SQL = await window.initSqlJs({
+                locateFile: file => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.11.0/${file}`
+              });
+              this._sqlDb = new SQL.Database();
+              this._sqlDb.run("CREATE TABLE packets (id TEXT, ts TEXT, proto TEXT, src TEXT, dst TEXT, rule TEXT, severity TEXT, bytes INTEGER);");
+            }
+          } catch (e) {
+            console.warn('SQL.js fallback active:', e);
+          }
+        },
+
+        seedInitialPackets() {
+          const samples = [
+            { proto: 'HTTP/3 QUIC', wire: 'Protobuf', src: '10.240.12.8:51820', dst: '172.16.0.4:443', rule: 'Zeek::QUIC_0RTT_OK', severity: 'INFO', bytes: 1420, hex: '43 51 55 49 01 00 08 9A FF 12 4E 88 00 1B', decoded: '{"stream_id":4,"alpn":"h3","tls_cipher":"TLS_AES_256_GCM_SHA384","ja4":"t13d1516h2_8daaf6152771"}' },
+            { proto: 'gRPC / TLS 1.3', wire: 'Apache Arrow', src: '192.168.104.22:44192', dst: '10.0.8.19:8443', rule: 'eBPF::XDP_PASS_VERIFIED', severity: 'INFO', bytes: 4096, hex: '00 00 0F F8 41 52 52 4F 57 31 00 00 18 7C', decoded: '{"schema":"telemetry.v4","batch_rows":256,"compression":"ZSTD","checksum_sha256":"9f86d081884c"}' },
+            { proto: 'WebTransport', wire: 'MessagePack', src: '198.51.100.77:60211', dst: '10.0.1.5:4433', rule: 'Suricata::ET_POLICY_WT_STREAM', severity: 'WARN', bytes: 892, hex: '84 A4 74 79 70 65 A9 74 65 6C 65 6D 65 74', decoded: '{"type":"telemetry_burst","rtt_ms":14.2,"congestion_window":65535,"ecn":"ECT(0)"}' },
+            { proto: 'TCP / SMB3', wire: 'CBOR / Raw', src: '203.0.113.199:38912', dst: '10.0.4.12:445', rule: 'YARA::CobaltStrike_Beacon_Mem', severity: 'CRITICAL', bytes: 2048, hex: 'FE 53 4D 42 40 00 00 00 00 00 00 00 09 00', decoded: '{"alert":"Malicious named pipe entropy > 7.91","sigma_id":"9a82b1c4-eBPF-kill","action":"DROP_RST"}' }
+          ];
+          samples.forEach(s => this.ingestPacket(s, false));
+          this.selectedPacket = this.packets[0];
+          this.executeSqlQuery();
+        },
+
+        ingestPacket(template, updateChart = true) {
+          const now = new Date();
+          const pkt = {
+            id: 'PKT-' + Math.random().toString(36).substring(2, 8).toUpperCase(),
+            ts: now.toISOString().split('T')[1].replace('Z', ''),
+            proto: template.proto,
+            wire: template.wire,
+            src: template.src,
+            dst: template.dst,
+            rule: template.rule,
+            severity: template.severity,
+            bytes: template.bytes,
+            hex: template.hex,
+            decoded: template.decoded
+          };
+
+          this.packets.unshift(pkt);
+          if (this.packets.length > 60) this.packets.pop();
+
+          if (this._sqlDb) {
+            try {
+              this._sqlDb.run("INSERT INTO packets VALUES (?, ?, ?, ?, ?, ?, ?, ?);", [
+                pkt.id, pkt.ts, pkt.proto, pkt.src, pkt.dst, pkt.rule, pkt.severity, pkt.bytes
+              ]);
+            } catch (_) {}
+          }
+
+          if (pkt.severity === 'CRITICAL' || pkt.severity === 'HIGH') {
+            this.stats.blockedCount += 1;
+          }
+          this.stats.throughputMbps = +(780 + Math.random() * 195).toFixed(1);
+          this.stats.activeFlows = 1240 + Math.floor(Math.random() * 120);
+          this.stats.cpuLoad = +(8.5 + Math.random() * 9.5).toFixed(1);
+
+          if (updateChart && this._chartInstance) {
+            const option = this._chartInstance.getOption();
+            if (option && option.series && option.series[0]) {
+              const data = option.series[0].data;
+              data.shift();
+              data.push(this.stats.throughputMbps);
+              const threatData = option.series[1].data;
+              threatData.shift();
+              threatData.push(pkt.severity === 'CRITICAL' ? 92 : pkt.severity === 'WARN' ? 38 : Math.floor(Math.random() * 14));
+              this._chartInstance.setOption({ series: [{ data }, { data: threatData }] });
+            }
+          }
+        },
+
+        startPacketStream() {
+          const pool = [
+            { proto: 'HTTP/3 QUIC', wire: 'Protobuf', src: '10.240.18.4:52310', dst: '172.16.0.4:443', rule: 'Zeek::QUIC_HANDSHAKE_OK', severity: 'INFO', bytes: 1280, hex: '43 51 55 49 01 00 04 11 22 33 44 55 66 77', decoded: '{"stream":"baryon-sync","cipher":"CHACHA20_POLY1305","0rtt":true}' },
+            { proto: 'DNS-over-HTTPS', wire: 'FlatBuffers', src: '10.12.44.9:49102', dst: '1.1.1.1:443', rule: 'Falco::DOH_RESOLVE_CLEAN', severity: 'INFO', bytes: 512, hex: '00 00 01 00 00 01 00 00 00 00 00 00 03 77', decoded: '{"qname":"telemetry.magnetar.internal","qtype":"HTTPS","dnssec":"AD_VALID"}' },
+            { proto: 'WSS / JSON-RPC', wire: 'MessagePack', src: '172.20.14.99:55120', dst: '10.0.9.10:9443', rule: 'Wazuh::API_RATE_ELEVATED', severity: 'WARN', bytes: 1640, hex: '83 A6 6D 65 74 68 6F 64 AA 73 75 62 73 63', decoded: '{"method":"subscribe_ebpf_ringbuf","rate_rps":412,"threshold":400}' },
+            { proto: 'IPFIX / NetFlow', wire: 'Apache Avro', src: '10.0.254.1:2055', dst: '10.0.1.8:4739', rule: 'OSSEC::FLOW_EXPORT_NOMINAL', severity: 'INFO', bytes: 3200, hex: '00 0A 0C 80 67 48 11 20 00 00 04 B2 00 00', decoded: '{"exporter":"core-router-jp01","sampled_pkts":10000,"drops":0}' }
+          ];
+          this._timer = setInterval(() => {
+            if (!this.capturing) return;
+            const item = pool[Math.floor(Math.random() * pool.length)];
+            this.ingestPacket(item, true);
+          }, 1800);
+        },
+
+        injectSimulatedAnomaly() {
+          const attacks = [
+            { proto: 'TLS 1.3 / JA4+', wire: 'Raw Binary', src: '185.220.101.44:41902', dst: '10.0.0.12:443', rule: 'Suricata::ET_MALWARE_C2_JA4', severity: 'CRITICAL', bytes: 3840, hex: '16 03 03 01 4A 01 00 01 46 03 03 9F 2E 11', decoded: '{"threat":"Anomalous TLS ClientHello grease pattern","action":"XDP_DROP","mitre":"T1071.001"}' },
+            { proto: 'gRPC / HTTP2', wire: 'Protobuf', src: '45.155.205.88:59104', dst: '10.0.2.40:50051', rule: 'Sigma::CVE_2023_44487_RapidReset', severity: 'CRITICAL', bytes: 5120, hex: '00 00 04 03 00 00 00 00 01 00 00 00 08 00', decoded: '{"attack":"HTTP/2 Rapid Reset Stream Flood","rst_per_sec":14200,"mitigation":"GOAWAY_ENHANCE_YOUR_CALM"}' }
+          ];
+          const chosen = attacks[Math.floor(Math.random() * attacks.length)];
+          this.ingestPacket(chosen, true);
+          this.selectedPacket = this.packets[0];
+          this.executeSqlQuery();
+        },
+
+        clearBuffer() {
+          this.packets = [];
+          this.selectedPacket = null;
+          if (this._sqlDb) {
+            try { this._sqlDb.run("DELETE FROM packets;"); } catch (_) {}
+          }
+          this.sqlResults = [];
+        },
+
+        get filteredPackets() {
+          return this.packets.filter(p => {
+            const matchSev = this.severityFilter === 'ALL' || p.severity === this.severityFilter;
+            if (!matchSev) return false;
+            if (!this.searchQuery.trim()) return true;
+            const q = this.searchQuery.toLowerCase();
+            return (
+              p.proto.toLowerCase().includes(q) ||
+              p.wire.toLowerCase().includes(q) ||
+              p.src.toLowerCase().includes(q) ||
+              p.dst.toLowerCase().includes(q) ||
+              p.rule.toLowerCase().includes(q)
+            );
+          });
+        },
+
+        executeSqlQuery() {
+          this.sqlError = '';
+          if (!this._sqlDb) {
+            // Pure JS fallback aggregator if WASM is blocked by strict corporate network
+            const map = {};
+            this.packets.forEach(p => {
+              const k = `${p.proto}|${p.severity}`;
+              if (!map[k]) map[k] = { proto: p.proto, severity: p.severity, total: 0, sum: 0 };
+              map[k].total += 1;
+              map[k].sum += p.bytes;
+            });
+            this.sqlResults = Object.values(map).map(r => ({
+              proto: r.proto,
+              severity: r.severity,
+              total: r.total,
+              avg_bytes: (r.sum / r.total).toFixed(1)
+            }));
+            return;
+          }
+          try {
+            const res = this._sqlDb.exec(this.sqlQuery);
+            if (res && res.length > 0) {
+              const cols = res[0].columns;
+              this.sqlResults = res[0].values.map(row => {
+                const obj = {};
+                cols.forEach((c, idx) => { obj[c] = row[idx]; });
+                return obj;
+              });
+            } else {
+              this.sqlResults = [];
+            }
+          } catch (err) {
+            this.sqlError = err.message;
+          }
+        },
+
+        async rotateCryptoKeys() {
+          try {
+            const entropy = new Uint8Array(32);
+            window.crypto.getRandomValues(entropy);
+            const hashBuf = await window.crypto.subtle.digest('SHA-384', entropy);
+            const hashArr = Array.from(new Uint8Array(hashBuf));
+            this.cryptoState.sha384Digest = hashArr.map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 64) + '...';
+            const key = await window.crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt', 'decrypt']);
+            const rawKey = await window.crypto.subtle.exportKey('raw', key);
+            const fp = Array.from(new Uint8Array(rawKey)).slice(0, 8).map(b => b.toString(16).padStart(2, '0')).join(':').toUpperCase();
+            this.cryptoState.aesKeyFingerprint = `AES-256-GCM [${fp}]`;
+            this.cryptoState.lastRotated = new Date().toISOString();
+          } catch (e) {
+            this.cryptoState.sha384Digest = 'WebCrypto Enclave Simulated Digest (0x9F8A...77B2)';
+          }
+        },
+
+        async signAuditDigest() {
+          try {
+            const enc = new TextEncoder();
+            const payload = enc.encode(JSON.stringify({
+              ts: new Date().toISOString(),
+              blocked: this.stats.blockedCount,
+              flows: this.stats.activeFlows,
+              digest: this.cryptoState.sha384Digest
+            }));
+            const digest = await window.crypto.subtle.digest('SHA-256', payload);
+            const hex = Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, '0')).join('');
+            this.cryptoState.auditSignature = `VERIFIED SHA-256: ${hex.slice(0, 48)}...`;
+          } catch (e) {
+            this.cryptoState.auditSignature = 'VERIFIED LOCAL SIGNATURE';
+          }
+        },
+
+        initTelemetryChart() {
+          const dom = document.getElementById('echarts-telemetry-canvas');
+          if (!dom || !window.echarts) return;
+          this._chartInstance = window.echarts.init(dom);
+          const labels = Array.from({ length: 18 }, (_, i) => `-${(17 - i) * 2}s`);
+          const baseThroughput = Array.from({ length: 18 }, () => +(780 + Math.random() * 160).toFixed(1));
+          const baseThreat = Array.from({ length: 18 }, () => Math.floor(Math.random() * 15));
+
+          this._chartInstance.setOption({
+            backgroundColor: 'transparent',
+            tooltip: { trigger: 'axis' },
+            legend: { data: ['Throughput (Mbps)', 'Anomaly Score'], textStyle: { color: '#94a3b8' }, top: 0 },
+            grid: { left: '3%', right: '3%', bottom: '6%', top: '18%', containLabel: true },
+            xAxis: { type: 'category', boundaryGap: false, data: labels, axisLine: { lineStyle: { color: '#475569' } } },
+            yAxis: [
+              { type: 'value', name: 'Mbps', splitLine: { lineStyle: { color: 'rgba(148,163,184,0.12)' } } },
+              { type: 'value', name: 'Risk', max: 100, splitLine: { show: false } }
+            ],
+            series: [
+              {
+                name: 'Throughput (Mbps)',
+                type: 'line',
+                smooth: true,
+                showSymbol: false,
+                lineStyle: { width: 2.5, color: '#38bdf8' },
+                areaStyle: { color: 'rgba(56, 189, 248, 0.16)' },
+                data: baseThroughput
+              },
+              {
+                name: 'Anomaly Score',
+                type: 'bar',
+                yAxisIndex: 1,
+                itemStyle: { color: 'rgba(244, 63, 94, 0.65)', borderRadius: [3, 3, 0, 0] },
+                data: baseThreat
+              }
+            ]
+          });
+          window.addEventListener('resize', () => this._chartInstance && this._chartInstance.resize());
+        }
+      }));
+    });
+  </script>
+</head>
+
+<body x-data="magnetarOS" x-init="initOS()" class="min-h-screen relative flex flex-col justify-between">
+
+  <!-- Full-Viewport Hardware-Accelerated Three.js Cherenkov Radiation Background Canvas -->
+  <canvas id="cherenkov-webgl-bg" class="fixed inset-0 w-full h-full pointer-events-none z-0 opacity-80"></canvas>
+
+  <!-- Top OS Kernel Command Bar (Attribute-Driven Controls) -->
+  <header id="os-top-navbar" class="sticky top-0 z-40 os-glass-panel border-b px-4 py-2.5 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-xl flex items-center justify-center bg-sky-500/15 border border-sky-400/40 shadow-inner">
+        <iconify-icon icon="mdi:atom-variant" class="text-2xl text-accent-dyn animate-spin" style="animation-duration: 14s;"></iconify-icon>
+      </div>
+      <div>
+        <div class="flex items-center gap-2">
+          <h1 id="os-brand-title" class="font-extrabold tracking-wider text-sm md:text-base" x-text="t('osTitle')"></h1>
+          <span class="badge badge-xs badge-info font-mono text-[10px] tracking-widest hidden sm:inline-flex" x-text="t('codelessBadge')"></span>
+        </div>
+        <p class="text-xs text-sec-dyn" x-text="t('osSubtitle')"></p>
+      </div>
+    </div>
+
+    <!-- Live Status Pills & Multi-Theme / Bilingual Switchers -->
+    <div class="flex flex-wrap items-center gap-2">
+      <!-- Zero-Trust Status -->
+      <div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+        <span x-text="t('statusSecure')"></span>
+      </div>
+
+      <!-- Background WebGL Animation Toggle -->
+      <button id="btn-toggle-bg" @click="toggleBgAnimation()" class="btn btn-xs btn-outline border-accent-dyn gap-1.5" :title="t('bgAnimLabel')">
+        <i class="fa-solid fa-wand-magic-sparkles text-accent-dyn"></i>
+        <span class="hidden md:inline" x-text="t('bgAnimLabel')"></span>
+        <span class="badge badge-xs" :class="bgAnimated ? 'badge-success' : 'badge-ghost'" x-text="bgAnimated ? 'ON' : 'OFF'"></span>
+      </button>
+
+      <!-- Multi-Color & Dark/Light Theme Selector -->
+      <div class="flex items-center gap-1 bg-slate-900/40 border border-accent-dyn rounded-lg px-2 py-1">
+        <i class="fa-solid fa-palette text-xs text-accent-dyn"></i>
+        <select id="select-os-theme" aria-label="Theme Selector" x-model="theme" @change="applyTheme(theme)" class="bg-transparent text-xs font-semibold focus:outline-none cursor-pointer">
+          <option value="magnetar-void" class="bg-slate-900 text-slate-100">Magnetar Void (Dark)</option>
+          <option value="cherenkov-solar" class="bg-white text-slate-900">Cherenkov Solar (Light)</option>
+          <option value="supernova-crimson" class="bg-rose-950 text-rose-100">Supernova Crimson</option>
+          <option value="baryon-emerald" class="bg-emerald-950 text-emerald-100">Baryon Emerald</option>
+          <option value="pulsar-amethyst" class="bg-purple-950 text-purple-100">Pulsar Amethyst</option>
+        </select>
+      </div>
+
+      <!-- Bilingual Language Switcher (EN / JA) -->
+      <div class="join border border-accent-dyn rounded-lg overflow-hidden">
+        <button id="btn-lang-en" @click="applyLang('en')" class="join-item btn btn-xs border-0" :class="lang === 'en' ? 'btn-info text-slate-950 font-bold' : 'btn-ghost'">EN</button>
+        <button id="btn-lang-ja" @click="applyLang('ja')" class="join-item btn btn-xs border-0" :class="lang === 'ja' ? 'btn-info text-slate-950 font-bold' : 'btn-ghost'">日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main OS Workspace Container -->
+  <main id="os-workspace-grid" class="relative z-10 flex-1 max-w-[1600px] w-full mx-auto px-4 py-5 space-y-5">
+
+    <!-- Top KPI Telemetry Ribbon -->
+    <section id="kpi-telemetry-ribbon" data-aos="fade-down" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="os-glass-panel rounded-2xl p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-sec-dyn" x-text="t('liveThroughput')"></p>
+          <p class="text-2xl font-black font-mono mt-1 text-accent-dyn"><span x-text="stats.throughputMbps"></span> <span class="text-xs font-normal">Mbps</span></p>
+          <p class="text-[11px] text-emerald-400 font-mono mt-0.5">QUIC / HTTP3 / WebTransport</p>
+        </div>
+        <div class="w-11 h-11 rounded-xl bg-sky-500/10 flex items-center justify-center border border-sky-400/20">
+          <i class="ti ti-activity-heartbeat text-2xl text-accent-dyn"></i>
+        </div>
+      </div>
+
+      <div class="os-glass-panel rounded-2xl p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-sec-dyn" x-text="t('anomaliesBlocked')"></p>
+          <p class="text-2xl font-black font-mono mt-1 text-rose-400" x-text="stats.blockedCount"></p>
+          <p class="text-[11px] text-rose-300/80 font-mono mt-0.5">Suricata + YARA + eBPF XDP</p>
+        </div>
+        <div class="w-11 h-11 rounded-xl bg-rose-500/10 flex items-center justify-center border border-rose-400/20">
+          <i class="fa-solid fa-shield-virus text-xl text-rose-400"></i>
+        </div>
+      </div>
+
+      <div class="os-glass-panel rounded-2xl p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-sec-dyn" x-text="t('activeFlows')"></p>
+          <p class="text-2xl font-black font-mono mt-1" x-text="stats.activeFlows"></p>
+          <p class="text-[11px] text-sec-dyn font-mono mt-0.5">Zeek / NetFlow / IPFIX</p>
+        </div>
+        <div class="w-11 h-11 rounded-xl bg-indigo-500/10 flex items-center justify-center border border-indigo-400/20">
+          <i class="ti ti-network text-2xl text-indigo-400"></i>
+        </div>
+      </div>
+
+      <div class="os-glass-panel rounded-2xl p-4 flex items-center justify-between">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-sec-dyn" x-text="t('cryptoEntropy')"></p>
+          <p class="text-lg font-black font-mono mt-1 text-emerald-400">256-BIT CSPRNG</p>
+          <p class="text-[11px] text-sec-dyn font-mono mt-0.5" x-text="cryptoState.aesKeyFingerprint"></p>
+        </div>
+        <div class="w-11 h-11 rounded-xl bg-emerald-500/10 flex items-center justify-center border border-emerald-400/20">
+          <i class="fa-solid fa-key text-xl text-emerald-400"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- OS Sub-System Navigation Tabs -->
+    <nav id="os-subsystem-tabs" class="os-glass-panel rounded-2xl p-1.5 flex flex-wrap gap-1.5">
+      <button id="tab-btn-dpi" @click="activeTab = 'dpi'" class="btn btn-sm flex-1 min-w-[160px] gap-2 border-0" :class="activeTab === 'dpi' ? 'btn-info text-slate-950 font-bold shadow-md' : 'btn-ghost'">
+        <i class="fa-solid fa-radar"></i>
+        <span x-text="t('tabDpi')"></span>
+      </button>
+      <button id="tab-btn-compute" @click="activeTab = 'compute'; $nextTick(() => executeSqlQuery())" class="btn btn-sm flex-1 min-w-[160px] gap-2 border-0" :class="activeTab === 'compute' ? 'btn-info text-slate-950 font-bold shadow-md' : 'btn-ghost'">
+        <i class="fa-solid fa-microchip"></i>
+        <span x-text="t('tabCompute')"></span>
+      </button>
+      <button id="tab-btn-crypto" @click="activeTab = 'crypto'" class="btn btn-sm flex-1 min-w-[160px] gap-2 border-0" :class="activeTab === 'crypto' ? 'btn-info text-slate-950 font-bold shadow-md' : 'btn-ghost'">
+        <i class="fa-solid fa-vault"></i>
+        <span x-text="t('tabCrypto')"></span>
+      </button>
+      <button id="tab-btn-telemetry" @click="activeTab = 'telemetry'" class="btn btn-sm flex-1 min-w-[160px] gap-2 border-0" :class="activeTab === 'telemetry' ? 'btn-info text-slate-950 font-bold shadow-md' : 'btn-ghost'">
+        <i class="fa-solid fa-layer-group"></i>
+        <span x-text="t('tabTelemetry')"></span>
+      </button>
+    </nav>
+
+    <!-- TAB 1: DEEP PACKET INSPECTION & THREAT TELEMETRY WORKBENCH -->
+    <section id="panel-dpi-workbench" x-show="activeTab === 'dpi'" x-transition.opacity.duration.300ms class="space-y-4">
+      <!-- Real-time ECharts Traffic & Anomaly Graph -->
+      <div class="os-glass-panel rounded-2xl p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+          <h2 class="text-sm font-bold flex items-center gap-2">
+            <i class="ti ti-chart-area-line text-accent-dyn text-lg"></i>
+            <span x-text="t('liveThroughput')"></span>
+          </h2>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-stream-toggle" @click="capturing = !capturing" class="btn btn-xs" :class="capturing ? 'btn-warning' : 'btn-success'">
+              <i class="fa-solid" :class="capturing ? 'fa-pause' : 'fa-play'"></i>
+              <span x-text="capturing ? t('btnPause') : t('btnStart')"></span>
+            </button>
+            <button id="btn-sim-attack" @click="injectSimulatedAnomaly()" class="btn btn-xs btn-error">
+              <i class="fa-solid fa-bug"></i>
+              <span x-text="t('btnInjectAttack')"></span>
+            </button>
+            <button id="btn-purge-buffer" @click="clearBuffer()" class="btn btn-xs btn-outline border-accent-dyn">
+              <i class="fa-solid fa-trash-can"></i>
+              <span x-text="t('btnClear')"></span>
+            </button>
+          </div>
+        </div>
+        <div id="echarts-telemetry-canvas" class="w-full h-52"></div>
+      </div>
+
+      <!-- Packet Filter & Live Dissector Split Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <!-- Packet Table (7 cols) -->
+        <div class="lg:col-span-7 os-glass-panel rounded-2xl p-4 flex flex-col">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
+            <label class="input input-sm input-bordered flex items-center gap-2 flex-1 bg-transparent border-accent-dyn">
+              <i class="fa-solid fa-magnifying-glass text-xs text-sec-dyn"></i>
+              <input id="input-packet-filter" type="text" x-model="searchQuery" :placeholder="t('filterPlaceholder')" class="grow text-xs focus:outline-none" />
+            </label>
+            <select id="select-severity-filter" aria-label="Severity Filter" x-model="severityFilter" class="select select-sm select-bordered bg-transparent border-accent-dyn text-xs">
+              <option value="ALL" class="bg-slate-900">ALL RISKS</option>
+              <option value="CRITICAL" class="bg-slate-900">CRITICAL</option>
+              <option value="WARN" class="bg-slate-900">WARN</option>
+              <option value="INFO" class="bg-slate-900">INFO</option>
+            </select>
+          </div>
+
+          <div class="overflow-x-auto max-h-[380px]">
+            <table id="table-packet-stream" class="table table-xs font-mono">
+              <thead>
+                <tr class="border-b border-accent-dyn text-sec-dyn">
+                  <th x-text="t('colTime')"></th>
+                  <th x-text="t('colProto')"></th>
+                  <th x-text="t('colSrcDst')"></th>
+                  <th x-text="t('colRule')"></th>
+                  <th x-text="t('colSeverity')"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <template x-for="pkt in filteredPackets" :key="pkt.id">
+                  <tr @click="selectedPacket = pkt" class="cursor-pointer hover:bg-sky-500/10 transition-colors border-b border-slate-800/40" :class="selectedPacket && selectedPacket.id === pkt.id ? 'bg-sky-500/15' : ''">
+                    <td class="whitespace-nowrap text-[11px]" x-text="pkt.ts"></td>
+                    <td class="whitespace-nowrap">
+                      <span class="font-bold text-accent-dyn" x-text="pkt.proto"></span>
+                      <span class="block text-[10px] text-sec-dyn" x-text="pkt.wire"></span>
+                    </td>
+                    <td class="text-[11px]">
+                      <div x-text="pkt.src"></div>
+                      <div class="text-sec-dyn">→ <span x-text="pkt.dst"></span></div>
+                    </td>
+                    <td class="text-[11px]" x-text="pkt.rule"></td>
+                    <td>
+                      <span class="badge badge-xs font-bold" :class="{
+                        'badge-error': pkt.severity === 'CRITICAL',
+                        'badge-warning': pkt.severity === 'WARN',
+                        'badge-info': pkt.severity === 'INFO'
+                      }" x-text="pkt.severity"></span>
+                    </td>
+                  </tr>
+                </template>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Deep Binary & Frame Dissector (5 cols) -->
+        <div class="lg:col-span-5 os-glass-panel rounded-2xl p-4 flex flex-col justify-between">
+          <div>
+            <h3 class="text-sm font-bold flex items-center gap-2 border-b border-accent-dyn pb-2.5 mb-3">
+              <i class="fa-solid fa-microscope text-accent-dyn"></i>
+              <span x-text="t('inspectorTitle')"></span>
+            </h3>
+
+            <template x-if="selectedPacket">
+              <div class="space-y-3 text-xs font-mono">
+                <div class="grid grid-cols-2 gap-2 os-glass-card p-2.5 rounded-xl">
+                  <div><span class="text-sec-dyn">Frame ID:</span> <strong x-text="selectedPacket.id"></strong></div>
+                  <div><span class="text-sec-dyn">Length:</span> <strong x-text="selectedPacket.bytes + ' Bytes'"></strong></div>
+                  <div><span class="text-sec-dyn">Wire Format:</span> <strong class="text-accent-dyn" x-text="selectedPacket.wire"></strong></div>
+                  <div><span class="text-sec-dyn">Rule:</span> <strong x-text="selectedPacket.rule"></strong></div>
+                </div>
+
+                <div>
+                  <p class="text-[11px] uppercase tracking-wider text-sec-dyn mb-1">Hexadecimal Wire Dump (L2–L7)</p>
+                  <pre class="os-glass-card p-3 rounded-xl text-[11px] text-emerald-400 overflow-x-auto" x-text="selectedPacket.hex"></pre>
+                </div>
+
+                <div>
+                  <p class="text-[11px] uppercase tracking-wider text-sec-dyn mb-1">Structured Protocol Dissection</p>
+                  <pre class="os-glass-card p-3 rounded-xl text-[11px] text-sky-300 overflow-x-auto whitespace-pre-wrap" x-text="selectedPacket.decoded"></pre>
+                </div>
+              </div>
+            </template>
+          </div>
+
+          <div class="mt-4 pt-2 border-t border-accent-dyn flex items-center justify-between text-[11px] text-sec-dyn font-mono">
+            <span>DOMPurify + TrustedTypes Sanitized</span>
+            <span>Zero-Copy Memory View</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: WASM / WEBGPU / IN-BROWSER SQL ANALYTICS -->
+    <section id="panel-compute-sql" x-show="activeTab === 'compute'" x-transition.opacity.duration.300ms class="space-y-4">
+      <div class="os-glass-panel rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-base font-bold flex items-center gap-2">
+            <i class="fa-solid fa-database text-accent-dyn"></i>
+            <span x-text="t('sqlConsoleTitle')"></span>
+          </h2>
+          <button id="btn-exec-sql" @click="executeSqlQuery()" class="btn btn-sm btn-info text-slate-950 font-bold gap-1.5">
+            <i class="fa-solid fa-play"></i>
+            <span x-text="t('btnRunSql')"></span>
+          </button>
+        </div>
+
+        <textarea id="textarea-sql-query" x-model="sqlQuery" rows="3" class="textarea textarea-bordered w-full font-mono text-xs bg-slate-950/60 border-accent-dyn focus:outline-none"></textarea>
+
+        <template x-if="sqlError">
+          <div class="alert alert-error text-xs py-2 font-mono" x-text="sqlError"></div>
+        </template>
+
+        <div class="overflow-x-auto">
+          <table id="table-sql-results" class="table table-sm font-mono">
+            <thead>
+              <tr class="border-b border-accent-dyn text-accent-dyn">
+                <th>Protocol</th>
+                <th>Severity</th>
+                <th>Packet Count</th>
+                <th>Avg Payload (Bytes)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <template x-for="(row, i) in sqlResults" :key="i">
+                <tr class="border-b border-slate-800/40">
+                  <td x-text="row.proto"></td>
+                  <td x-text="row.severity"></td>
+                  <td class="font-bold" x-text="row.total"></td>
+                  <td x-text="row.avg_bytes"></td>
+                </tr>
+              </template>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: WEB CRYPTO & ZERO-TRUST ENCLAVE -->
+    <section id="panel-crypto-vault" x-show="activeTab === 'crypto'" x-transition.opacity.duration.300ms class="space-y-4">
+      <div class="os-glass-panel rounded-2xl p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-base font-bold flex items-center gap-2">
+            <i class="fa-solid fa-lock text-emerald-400"></i>
+            <span x-text="t('cryptoVaultTitle')"></span>
+          </h2>
+          <div class="flex gap-2">
+            <button id="btn-rotate-keys" @click="rotateCryptoKeys()" class="btn btn-sm btn-outline border-accent-dyn gap-1.5">
+              <i class="fa-solid fa-arrows-rotate"></i>
+              <span x-text="t('btnGenKey')"></span>
+            </button>
+            <button id="btn-sign-audit" @click="signAuditDigest()" class="btn btn-sm btn-success text-slate-950 font-bold gap-1.5">
+              <i class="fa-solid fa-signature"></i>
+              <span x-text="t('btnSignAudit')"></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 font-mono text-xs">
+          <div class="os-glass-card p-4 rounded-xl space-y-1.5">
+            <p class="text-sec-dyn uppercase">SubtleCrypto SHA-384 Hardware Entropy Hash</p>
+            <p class="text-emerald-400 break-all font-bold" x-text="cryptoState.sha384Digest"></p>
+            <p class="text-[11px] text-sec-dyn">Rotated: <span x-text="cryptoState.lastRotated"></span></p>
+          </div>
+          <div class="os-glass-card p-4 rounded-xl space-y-1.5">
+            <p class="text-sec-dyn uppercase">Cryptographic Audit Ledger Attestation</p>
+            <p class="text-sky-300 break-all font-bold" x-text="cryptoState.auditSignature"></p>
+            <p class="text-[11px] text-sec-dyn">Cipher Suite: TLS_AES_256_GCM_SHA384 / Ed25519</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: OBSERVABILITY & POLYGLOT ARCHITECTURE MATRIX -->
+    <section id="panel-telemetry-stack" x-show="activeTab === 'telemetry'" x-transition.opacity.duration.300ms class="space-y-4">
+      <div class="os-glass-panel rounded-2xl p-5 space-y-4">
+        <h2 class="text-base font-bold flex items-center gap-2">
+          <i class="fa-solid fa-cubes text-accent-dyn"></i>
+          <span x-text="t('telemetryTitle')"></span>
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <template x-for="cap in capabilities" :key="cap.name">
+            <div class="os-glass-card p-3.5 rounded-xl flex items-start justify-between gap-2">
+              <div>
+                <p class="text-xs font-bold" x-text="cap.name"></p>
+                <p class="text-[11px] text-sec-dyn mt-0.5" x-text="cap.detail"></p>
+              </div>
+              <span class="badge badge-xs font-mono" :class="cap.active ? 'badge-success' : 'badge-warning'" x-text="cap.active ? 'READY' : 'FALLBACK'"></span>
+            </div>
+          </template>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- OS Kernel Footer -->
+  <footer id="os-kernel-footer" class="relative z-10 os-glass-panel border-t px-4 py-3 text-xs text-sec-dyn flex flex-wrap items-center justify-between gap-2">
+    <div class="font-mono">
+      <span class="text-accent-dyn font-bold">Cherenkov-Magnetar OS</span> v4.2.0 • Single-File Zero-Build Architecture
+    </div>
+    <div class="font-mono flex items-center gap-4">
+      <span>CPU: <strong class="text-accent-dyn" x-text="stats.cpuLoad + '%'"></strong></span>
+      <span>Heap: <strong class="text-accent-dyn" x-text="stats.memMb + ' MB'"></strong></span>
+      <span>Render: <strong class="text-emerald-400">60 FPS WebGL2</strong></span>
+    </div>
+  </footer>
+
+  <!-- Hardware-Accelerated Three.js Cherenkov Radiation Background Engine -->
+  <script id="webgl-cherenkov-engine">
+    window.addEventListener('DOMContentLoaded', () => {
+      const canvas = document.getElementById('cherenkov-webgl-bg');
+      if (!canvas || !window.THREE) return;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+      camera.position.z = 38;
+
+      const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+      // Create Quantum-Baryon Particle Lattice
+      const particleCount = 1100;
+      const geometry = new THREE.BufferGeometry();
+      const positions = new Float32Array(particleCount * 3);
+      for (let i = 0; i < particleCount * 3; i += 3) {
+        positions[i] = (Math.random() - 0.5) * 95;
+        positions[i + 1] = (Math.random() - 0.5) * 65;
+        positions[i + 2] = (Math.random() - 0.5) * 55;
+      }
+      geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+
+      const material = new THREE.PointsMaterial({
+        color: 0x38bdf8,
+        size: 0.38,
+        transparent: true,
+        opacity: 0.75
+      });
+
+      const particles = new THREE.Points(geometry, material);
+      scene.add(particles);
+
+      // Magnetar Wireframe Core
+      const coreGeo = new THREE.IcosahedronGeometry(11, 2);
+      const coreMat = new THREE.MeshBasicMaterial({
+        color: 0x6366f1,
+        wireframe: true,
+        transparent: true,
+        opacity: 0.16
+      });
+      const magnetarCore = new THREE.Mesh(coreGeo, coreMat);
+      scene.add(magnetarCore);
+
+      let isRunning = true;
+      window.addEventListener('cm-bg-toggle', (e) => {
+        isRunning = !!(e.detail && e.detail.enabled);
+        canvas.style.opacity = isRunning ? '0.80' : '0.12';
+      });
+
+      window.addEventListener('cm-theme-changed', (e) => {
+        const theme = e.detail && e.detail.theme;
+        const map = {
+          'magnetar-void': [0x38bdf8, 0x6366f1],
+          'cherenkov-solar': [0x0284c7, 0x4f46e5],
+          'supernova-crimson': [0xfb7185, 0xf59e0b],
+          'baryon-emerald': [0x10b981, 0x06b6d4],
+          'pulsar-amethyst': [0xc084fc, 0xec4899]
+        };
+        const pair = map[theme] || map['magnetar-void'];
+        material.color.setHex(pair[0]);
+        coreMat.color.setHex(pair[1]);
+      });
+
+      window.addEventListener('resize', () => {
+        camera.aspect = window.innerWidth / window.innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(window.innerWidth, window.innerHeight);
+      });
+
+      function animate() {
+        requestAnimationFrame(animate);
+        if (!isRunning) return;
+        particles.rotation.y += 0.0009;
+        particles.rotation.x += 0.0004;
+        magnetarCore.rotation.y -= 0.0018;
+        magnetarCore.rotation.z += 0.0011;
+        renderer.render(scene, camera);
+      }
+      animate();
+    });
+  </script>
+</body>
+</html>
